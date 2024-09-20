@@ -1,5 +1,10 @@
-# Strings
-___
+<h1 align="center">Strings</h1>
+
+<p align="center">
+<a href="#strings">Strings</a>• 
+<a href="#memory">Memory</a> • 
+<a href="#utils">Lists</a>
+</p>
 
 
 ## `ft_substr`
@@ -180,8 +185,14 @@ ft_striteri(str, to_uppercase); // Transform passed string to "HELLO"
 
 ---
 
-# Utils
-___
+<h1 align="center">Utils</h1>
+
+<p align="center">
+<a href="#strings">Strings</a>• 
+<a href="#memory">Memory</a> • 
+<a href="#utils">Lists</a>
+</p>
+
 
 ## `ft_itoa`
 
@@ -292,8 +303,14 @@ ft_putnbr_fd(1234, 1); // Outputs "1234" to standard output (fd 1)
 
 ---
 
-# Lists
-___
+<h1 align="center">Lists</h1>
+
+<p align="center">
+<a href="#strings">Strings</a>• 
+<a href="#memory">Memory</a> • 
+<a href="#utils">Lists</a>
+</p>
+
 
 ## `ft_lstnew`
 

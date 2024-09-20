@@ -38,6 +38,6 @@ Welcome to the **Libft** documentation! This project is part of the 42 curriculu
 - Functions like `ft_lstnew`, `ft_lstadd_front`, `ft_lstsize`, `ft_lstlast`, `ft_lstadd_back`, `ft_lstdelone`, `ft_lstclear`, `ft_lstiter`, and `ft_lstmap` provide the ability to create and manipulate singly linked lists, including adding nodes, traversing the list, and applying functions to elements.  
 
 <p align="center">
-<a href="#strings"> Top ⬆️ </a>• 
+<a href="#documentation"> Top ⬆️ </a>• 
 <a href="https://github.com/pin3dev/42_Libft/wiki/Additional">Next ➡️</a>
 </p>

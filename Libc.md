@@ -1,4 +1,4 @@
-# Libc
+# Strings
 ___
 
 ## `ft_strlen`
@@ -244,6 +244,8 @@ free(copy); // Freeing the allocated memory
 ```
 
 ---
+# Memory
+___
 
 ## `ft_memset`
 
@@ -441,7 +443,8 @@ void *ptr = calloc(nmemb, size); // Returns NULL due to integer overflow
 ```
 
 ---
-
+# Utils
+___
 
 ## `ft_isalpha`
 

@@ -1,7 +1,7 @@
 <h1 align="center">Strings</h1>
 
 <p align="center">
-<a href="#utils">Utils</a> • 
+<a href="#utils">Utils</a>• 
 <a href="#lists">Lists</a>
 </p>
 
@@ -188,7 +188,8 @@ ft_striteri(str, to_uppercase); // Transform passed string to "HELLO"
 
 <p align="center">
 <a href="#strings">Strings</a>• 
-<a href="#lists">Lists</a>
+<a href="#lists">Lists</a>•
+<a href="#strings"> Top ⬆️ </a>
 </p>
 
 
@@ -305,7 +306,8 @@ ft_putnbr_fd(1234, 1); // Outputs "1234" to standard output (fd 1)
 
 <p align="center">
 <a href="#strings">Strings</a>• 
-<a href="#utils">Utils</a> 
+<a href="#utils">Utils</a>•
+<a href="#strings"> Top ⬆️ </a> 
 </p>
 
 

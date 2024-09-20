@@ -247,10 +247,15 @@ char *copy = strdup("Hello"); // Allocates and copies "Hello" into a new string
 char *copy = strdup("Hello");
 free(copy); // Freeing the allocated memory
 ```
-
 ---
-# Memory
-___
+
+<h1 align="center">Memory</h1>
+
+<p align="center">
+<a href="#strings">Strings</a>• 
+<a href="#memory">Memory</a> • 
+<a href="#utils">Utils</a>
+</p>
 
 ## `ft_memset`
 
@@ -448,8 +453,16 @@ void *ptr = calloc(nmemb, size); // Returns NULL due to integer overflow
 ```
 
 ---
-# Utils
-___
+
+
+<h1 align="center">Utils</h1>
+
+<p align="center">
+<a href="#strings">Strings</a>• 
+<a href="#memory">Memory</a> • 
+<a href="#utils">Utils</a>
+</p>
+
 
 ## `ft_isalpha`
 

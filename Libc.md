@@ -1,5 +1,10 @@
-# Strings
-___
+<h1 align="center">Strings</h1>
+
+<p align="center">
+<a href="#strings">Strings</a>• 
+<a href="#memory">Memory</a> • 
+<a href="#utils">Utils</a>
+</p>
 
 ## `ft_strlen`
 

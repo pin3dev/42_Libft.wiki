@@ -649,3 +649,9 @@ int number = atoi("999999999999999999999999"); // Undefined behavior, may overfl
 ```
 
 ---
+
+<p align="center">
+<a href="https://github.com/pin3dev/42_Libft/wiki/Home"> Previous ⬅️ </a>• 
+<a href="#strings"> Top ⬆️ </a>• 
+<a href="https://github.com/pin3dev/42_Libft/wiki/Additional">Next ➡️ </a>
+</p>

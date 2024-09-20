@@ -536,5 +536,4 @@ t_list *new_list = ft_lstmap(head, toupper, del_content); // Creates new list wi
 <p align="center">
 <a href="https://github.com/pin3dev/42_Libft/wiki/Home"> Previous ⬅️ </a>• 
 <a href="#strings"> Top ⬆️ </a>• 
-<a href="https://github.com/pin3dev/42_Libft/wiki/Additional">Next ➡️ </a>
 </p>

@@ -4,7 +4,7 @@ Welcome to the **Libft** documentation! This project is part of the 42 curriculu
 
 ### Libft Functions
 
-| **Function**                                                                                              | **C Standard Lib** | **Additional** | **String** | **Memory** | **Utils** | **List** |
+| **Function**                                                                                              | **Libc** | **Additional** | **String** | **Memory** | **Utils** | **List** |
 |-----------------------------------------------------------------------------------------------------------|:------------------:|:--------------:|:----------:|:----------:|:---------:|:--------:|
 | `ft_strlen`, `ft_strlcpy`, `ft_strlcat`, `ft_strchr`, `ft_strrchr`, `ft_strncmp`, `ft_strnstr`, `ft_strdup` | ✓                  |                | ✓          |            |           |          |
 | `ft_substr`, `ft_strjoin`, `ft_strtrim`, `ft_split`, `ft_strmapi`, `ft_striteri`                           |                    | ✓              | ✓          |            |           |          |
@@ -35,4 +35,9 @@ Welcome to the **Libft** documentation! This project is part of the 42 curriculu
 ### List Functions (Bonus)
 
 - The **List** functions focus on operations involving linked lists, a fundamental data structure in C programming.
-- Functions like `ft_lstnew`, `ft_lstadd_front`, `ft_lstsize`, `ft_lstlast`, `ft_lstadd_back`, `ft_lstdelone`, `ft_lstclear`, `ft_lstiter`, and `ft_lstmap` provide the ability to create and manipulate singly linked lists, including adding nodes, traversing the list, and applying functions to elements.
+- Functions like `ft_lstnew`, `ft_lstadd_front`, `ft_lstsize`, `ft_lstlast`, `ft_lstadd_back`, `ft_lstdelone`, `ft_lstclear`, `ft_lstiter`, and `ft_lstmap` provide the ability to create and manipulate singly linked lists, including adding nodes, traversing the list, and applying functions to elements.  
+
+<p align="center">
+<a href="#strings"> Top ⬆️ </a>• 
+<a href="https://github.com/pin3dev/42_Libft/wiki/Additional">Next ➡️</a>
+</p>

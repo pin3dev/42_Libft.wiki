@@ -1,7 +1,6 @@
 <h1 align="center">Strings</h1>
 
 <p align="center">
-<a href="#strings">Strings</a>• 
 <a href="#utils">Utils</a> • 
 <a href="#lists">Lists</a>
 </p>
@@ -189,7 +188,6 @@ ft_striteri(str, to_uppercase); // Transform passed string to "HELLO"
 
 <p align="center">
 <a href="#strings">Strings</a>• 
-<a href="#utils">Utils</a> • 
 <a href="#lists">Lists</a>
 </p>
 
@@ -307,8 +305,7 @@ ft_putnbr_fd(1234, 1); // Outputs "1234" to standard output (fd 1)
 
 <p align="center">
 <a href="#strings">Strings</a>• 
-<a href="#utils">Utils</a> • 
-<a href="#lists">Lists</a>
+<a href="#utils">Utils</a> 
 </p>
 
 
@@ -534,6 +531,6 @@ t_list *new_list = ft_lstmap(head, toupper, del_content); // Creates new list wi
 ---
 
 <p align="center">
-<a href="https://github.com/pin3dev/42_Libft/wiki/Home"> Previous ⬅️ </a>• 
+<a href="https://github.com/pin3dev/42_Libft/wiki/Libc"> Previous ⬅️ </a>• 
 <a href="#strings"> Top ⬆️ </a>• 
 </p>

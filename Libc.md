@@ -1,8 +1,7 @@
 <h1 align="center">Strings</h1>
 
 <p align="center">
-<a href="#strings">Strings</a>• 
-<a href="#memory">Memory</a> • 
+<a href="#memory">Memory</a>• 
 <a href="#utils">Utils</a>
 </p>
 
@@ -253,8 +252,8 @@ free(copy); // Freeing the allocated memory
 
 <p align="center">
 <a href="#strings">Strings</a>• 
-<a href="#memory">Memory</a> • 
-<a href="#utils">Utils</a>
+<a href="#utils">Utils</a>•
+<a href="#strings"> Top ⬆️ </a>
 </p>
 
 ## `ft_memset`
@@ -459,8 +458,8 @@ void *ptr = calloc(nmemb, size); // Returns NULL due to integer overflow
 
 <p align="center">
 <a href="#strings">Strings</a>• 
-<a href="#memory">Memory</a> • 
-<a href="#utils">Utils</a>
+<a href="#memory">Memory</a>• 
+<a href="#strings"> Top ⬆️ </a>
 </p>
 
 

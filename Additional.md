@@ -76,7 +76,7 @@ Creates a new string, which is a copy of `s1` with the characters specified in `
 | **Parameters**       | `s1`: The string to be trimmed.                                                                 |
 |                      | `set`: The reference set of characters to trim.                                                 |
 | **Return value**     | A newly allocated trimmed string, or `NULL` if the allocation fails.                             |
-| **Equivalent**       | C++ have similar behavior using methods like `.find_first_not_of()` and `.find_last_not_of()`. |
+| **Equivalent**       | None.                                                                                           |
 
 #### **Usage Example:**
 
@@ -222,7 +222,7 @@ Writes the character `c` to the given file descriptor.
 | **Parameters**       | `c`: The character to output.                                                                    |
 |                      | `fd`: The file descriptor on which to write.                                                     |
 | **Return value**     | None.                                                                                            |
-| **Equivalent**       | The C++ `std::ostream` class has the `.put()` method to write characters to a stream, including file streams. |  
+| **Equivalent**       | In C, the `write(2)` function can be used to write directly to a file descriptor.                |                      
 
 #### **Usage Example:**
 
@@ -242,7 +242,7 @@ Writes the string `s` to the given file descriptor.
 | **Parameters**       | `s`: The string to output.                                                                       |
 |                      | `fd`: The file descriptor on which to write.                                                     |
 | **Return value**     | None.                                                                                            |
-| **Equivalent**       | The C++ `std::ostream` class can be used to output strings to a stream, including file streams. |                                            |
+| **Equivalent**       | None.                                                                                           |
 
 #### **Usage Example:**
 
@@ -262,7 +262,7 @@ Writes the string `s` to the given file descriptor, followed by a newline.
 | **Parameters**       | `s`: The string to output.                                                                       |
 |                      | `fd`: The file descriptor on which to write.                                                     |
 | **Return value**     | None.                                                                                            |
-| **Equivalent**       | The C++ has the `::operator<<` operator to output strings with newline characters.               |
+| **Equivalent**       | None.                                                                                            |
 
 #### **Usage Example:**
 
@@ -282,7 +282,7 @@ Writes the integer `n` to the given file descriptor.
 | **Parameters**       | `n`: The integer to output.                                                                      |
 |                      | `fd`: The file descriptor on which to write.                                                     |
 | **Return value**     | None.                                                                                            |
-| **Equivalent**       | The C++ has the `::operator<<` can be used to output integers too.                               | 
+| **Equivalent**       | None.                                                                                            | 
 
 #### **Usage Example:**
 
@@ -304,7 +304,7 @@ Creates a new element of a linked list. The variable `content` is initialized wi
 |:---------------------|:------------------------------------------------------------------------------------------------|
 | **Parameters**       | `content`: The content to store in the new list element.                                         |
 | **Return value**     | A newly allocated list element. Returns `NULL` if the allocation fails.                          |
-| **Equivalent**       | Similar to creating a node in a linked list in C++ using a class or struct.                      |
+| **Equivalent**       | The C++ `std::list` STL automatically manages memory and pointers for a linked list.             |              
 
 #### **Usage Example:**
 
@@ -332,7 +332,7 @@ Adds the element `new` at the beginning of the list `lst`.
 | **Parameters**       | `lst`: A pointer to the first element of the list.                                               |
 |                      | `new`: The new element to add.                                                                   |
 | **Return value**     | None.                                                                                            |
-| **Equivalent**       | Similar to adding a new node at the beginning of a linked list in C++.                            |
+| **Equivalent**       | The C++ `std::list` class has the `.push_front()` method to add elements to the front of the list.|  
 
 #### **Usage Example:**
 
@@ -355,7 +355,7 @@ Adds the element `new` at the end of the list `lst`.
 | **Parameters**       | `lst`: A pointer to the first element of the list.                                               |
 |                      | `new`: The new element to add at the end.                                                        |
 | **Return value**     | None.                                                                                            |
-| **Equivalent**       | Similar to adding a new node at the end of a linked list in C++.                                  |
+| **Equivalent**       | The C++ `std::list` class has the `.push_back()` method to add elements to the back of the list. |  
 
 #### **Usage Example:**
 
@@ -380,7 +380,7 @@ Counts the number of elements in a list.
 |:---------------------|:------------------------------------------------------------------------------------------------|
 | **Parameters**       | `lst`: The beginning of the list.                                                                |
 | **Return value**     | The number of elements in the list.                                                              |
-| **Equivalent**       | Similar to iterating through a linked list to count nodes in C++.                                 |
+| **Equivalent**       | The C++ `std::list` class has the `.size()` method to return the number of elements in the list. |
 
 #### **Usage Example:**
 
@@ -401,7 +401,7 @@ Returns the last element of the list.
 |:---------------------|:------------------------------------------------------------------------------------------------|
 | **Parameters**       | `lst`: The beginning of the list.                                                                |
 | **Return value**     | The last element of the list. Returns `NULL` if the list is empty.                               |
-| **Equivalent**       | Similar a iterar até o final de uma lista encadeada em C++.                                       |
+| **Equivalent**       | The C++ `std::list` class has the `.back()` method to access the last element of the list.      |
 
 #### **Usage Example:**
 
@@ -423,7 +423,7 @@ Takes as a parameter an element and frees the memory of the element's content us
 | **Parameters**       | `lst`: The element to free.                                                                      |
 |                      | `del`: A function used to free the content of the element.                                        |
 | **Return value**     | None.                                                                                            |
-| **Equivalent**       | Similar a remover e liberar um nó em uma lista encadeada em C++.                                  |
+| **Equivalent**       |  None.                                                                                            |
 
 #### **Usage Example:**
 
@@ -450,7 +450,7 @@ Deletes and frees the memory of all the elements in the list starting from `lst`
 | **Parameters**       | `lst`: The address of a pointer to the first element of the list.                                |
 |                      | `del`: A function used to free the content of each element.                                      |
 | **Return value**     | None.                                                                                            |
-| **Equivalent**       | Similar a liberar uma lista encadeada inteira em C++.                                             |
+| **Equivalent**       | The C++ `std::list` class has the `.clear()` method to remove all elements from the list and free memory. |
 
 #### **Usage Example:**
 
@@ -477,7 +477,7 @@ Iterates through the list `lst` and applies the function `f` to the content of e
 | **Parameters**       | `lst`: The address of a pointer to the first element of the list.                                |
 |                      | `f`: The function to apply to the content of each element.                                       |
 | **Return value**     | None.                                                                                            |
-| **Equivalent**       | Similar a iterar sobre uma lista encadeada e aplicar uma função em C++.                           |
+| **Equivalent**       | The C++ `std::for_each` algorithm can be used to apply a function to each element in a `std::list`.|
 
 #### **Usage Example:**
 
@@ -505,7 +505,7 @@ Iterates through the list `lst` and applies the function `f` to the content of e
 |                      | `f`: The function to apply to the content of each element.                                       |
 |                      | `del`: A function to free the content if necessary.                                              |
 | **Return value**     | A new list resulting from the successive applications of `f`, or `NULL` if allocation fails.      |
-| **Equivalent**       | Similar to transforming a linked list into a new list in C++.                                     |
+| **Equivalent**       | The C++ `std::transform` algorithm can be used to apply a function to each element in a `std::list`.|
 
 #### **Usage Example:**
 

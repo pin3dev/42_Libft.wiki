@@ -13,7 +13,7 @@ Creates a new string by extracting a substring from the string `s`, starting at 
 |                      | `start`: The starting index of the substring in the string `s`.                                  |
 |                      | `len`: The maximum length of the substring.                                                      |
 | **Return value**     | A newly allocated substring, or `NULL` if the allocation fails.                                  |
-| **C++ Equivalent**   | The C++ `std::string` class has the `.substr()` method to extract substrings.                    |
+| **Equivalent**       | The C++ `std::string` class has the `.substr()` method to extract substrings.                    |
 
 #### **Usage Example:**:
 
@@ -44,7 +44,7 @@ Creates a new string, which is the result of the concatenation of `s1` and `s2`.
 | **Parameters**       | `s1`: The prefix string.                                                                         |
 |                      | `s2`: The suffix string.                                                                         |
 | **Return value**     | A newly allocated string resulting from the concatenation of `s1` and `s2`, or `NULL` if the allocation fails. |
-| **C++ Equivalent**   | The C++ `std::string` class concatenation using the `+` operator.                  |
+| **Equivalent**       | The C++ `std::string` class concatenation using the `+` operator.                  |
 
 #### **Usage Example:**
 
@@ -76,7 +76,7 @@ Creates a new string, which is a copy of `s1` with the characters specified in `
 | **Parameters**       | `s1`: The string to be trimmed.                                                                 |
 |                      | `set`: The reference set of characters to trim.                                                 |
 | **Return value**     | A newly allocated trimmed string, or `NULL` if the allocation fails.                             |
-| **C++ Equivalent**   | C++ have similar behavior using methods like `.find_first_not_of()` and `.find_last_not_of()`. |
+| **Equivalent**       | C++ have similar behavior using methods like `.find_first_not_of()` and `.find_last_not_of()`. |
 
 #### **Usage Example:**
 
@@ -106,7 +106,7 @@ Creates an array of strings obtained by splitting `s` using the character `c` as
 | **Parameters**       | `s`: The string to be split.                                                                    |
 |                      | `c`: The delimiter character.                                                                   |
 | **Return value**     | A newly allocated array of strings resulting from the split, or `NULL` if the allocation fails.  |
-| **C++ Equivalent**   | In C++, the `std::string` class can be split using custom functions with delimiters.             |
+| **Equivalent**       | None.                                                                                           |
 
 #### **Usage Example:**
 
@@ -136,7 +136,7 @@ Applies the function `f` to each character of the string `s` to create a new str
 | **Parameters**       | `s`: The string on which to iterate.                                                             |
 |                      | `f`: The function to apply to each character.                                                    |
 | **Return value**     | A newly allocated string, or `NULL` if the allocation fails.                                      |
-| **C++ Equivalent**   | C++ uses lambda functions with `std::transform` to apply a function to each character of a string. |
+| **Equivalent**       | None.                                                                                           |
 
 #### **Usage Example:**
 
@@ -165,7 +165,7 @@ Applies the function `f` to each character of the string `s`, passing its index 
 | **Parameters**       | `s`: The string on which to iterate.                                                             |
 |                      | `f`: The function to apply to each character, taking its index and the character as arguments.   |
 | **Return value**     | None.                                                                                            |
-| **C++ Equivalent**   | In C++, this can be done using lambdas and iteration over `std::string`.                          |
+| **Equivalent**       | None.                                                                                           |
 
 #### **Usage Example:**
 
@@ -192,7 +192,7 @@ Creates a string representing the integer received as an argument.
 |:---------------------|:------------------------------------------------------------------------------------------------|
 | **Parameters**       | `n`: The integer to convert into a string.                                                       |
 | **Return value**     | A newly allocated string representing the integer. Returns `NULL` if the allocation fails.        |
-| **C++ Equivalent**   | In C++, you can use `std::to_string()` to convert integers to strings.                            |
+| **Equivalent**       | C++11 have similar behavior using methods like `std::to_string()` to convert integers to strings.|          
 
 #### **Usage Example:**
 
@@ -222,7 +222,7 @@ Writes the character `c` to the given file descriptor.
 | **Parameters**       | `c`: The character to output.                                                                    |
 |                      | `fd`: The file descriptor on which to write.                                                     |
 | **Return value**     | None.                                                                                            |
-| **C++ Equivalent**   | In C++, `std::ostream::put()` can be used to write characters to a stream, including file streams. |
+| **Equivalent**       | The C++ `std::ostream` class has the `.put()` method to write characters to a stream, including file streams. |  
 
 #### **Usage Example:**
 
@@ -242,7 +242,7 @@ Writes the string `s` to the given file descriptor.
 | **Parameters**       | `s`: The string to output.                                                                       |
 |                      | `fd`: The file descriptor on which to write.                                                     |
 | **Return value**     | None.                                                                                            |
-| **C++ Equivalent**   | `std::ostream` can be used to output strings in C++.                                              |
+| **Equivalent**       | The C++ `std::ostream` class can be used to output strings to a stream, including file streams. |                                            |
 
 #### **Usage Example:**
 
@@ -262,7 +262,7 @@ Writes the string `s` to the given file descriptor, followed by a newline.
 | **Parameters**       | `s`: The string to output.                                                                       |
 |                      | `fd`: The file descriptor on which to write.                                                     |
 | **Return value**     | None.                                                                                            |
-| **C++ Equivalent**   | In C++, `std::ostream::operator<<` can be used to output strings with newline characters.         |
+| **Equivalent**       | The C++ has the `::operator<<` operator to output strings with newline characters.               |
 
 #### **Usage Example:**
 
@@ -282,7 +282,7 @@ Writes the integer `n` to the given file descriptor.
 | **Parameters**       | `n`: The integer to output.                                                                      |
 |                      | `fd`: The file descriptor on which to write.                                                     |
 | **Return value**     | None.                                                                                            |
-| **C++ Equivalent**   | In C++, `std::ostream::operator<<` can be used to output integers.                                |
+| **Equivalent**       | The C++ has the `::operator<<` can be used to output integers too.                               | 
 
 #### **Usage Example:**
 
@@ -304,7 +304,7 @@ Creates a new element of a linked list. The variable `content` is initialized wi
 |:---------------------|:------------------------------------------------------------------------------------------------|
 | **Parameters**       | `content`: The content to store in the new list element.                                         |
 | **Return value**     | A newly allocated list element. Returns `NULL` if the allocation fails.                          |
-| **C++ Equivalent**   | Similar to creating a node in a linked list in C++ using a class or struct.                      |
+| **Equivalent**       | Similar to creating a node in a linked list in C++ using a class or struct.                      |
 
 #### **Usage Example:**
 
@@ -332,7 +332,7 @@ Adds the element `new` at the beginning of the list `lst`.
 | **Parameters**       | `lst`: A pointer to the first element of the list.                                               |
 |                      | `new`: The new element to add.                                                                   |
 | **Return value**     | None.                                                                                            |
-| **C++ Equivalent**   | Similar to adding a new node at the beginning of a linked list in C++.                            |
+| **Equivalent**       | Similar to adding a new node at the beginning of a linked list in C++.                            |
 
 #### **Usage Example:**
 
@@ -355,7 +355,7 @@ Adds the element `new` at the end of the list `lst`.
 | **Parameters**       | `lst`: A pointer to the first element of the list.                                               |
 |                      | `new`: The new element to add at the end.                                                        |
 | **Return value**     | None.                                                                                            |
-| **C++ Equivalent**   | Similar to adding a new node at the end of a linked list in C++.                                  |
+| **Equivalent**       | Similar to adding a new node at the end of a linked list in C++.                                  |
 
 #### **Usage Example:**
 
@@ -380,7 +380,7 @@ Counts the number of elements in a list.
 |:---------------------|:------------------------------------------------------------------------------------------------|
 | **Parameters**       | `lst`: The beginning of the list.                                                                |
 | **Return value**     | The number of elements in the list.                                                              |
-| **C++ Equivalent**   | Similar to iterating through a linked list to count nodes in C++.                                 |
+| **Equivalent**       | Similar to iterating through a linked list to count nodes in C++.                                 |
 
 #### **Usage Example:**
 
@@ -401,7 +401,7 @@ Returns the last element of the list.
 |:---------------------|:------------------------------------------------------------------------------------------------|
 | **Parameters**       | `lst`: The beginning of the list.                                                                |
 | **Return value**     | The last element of the list. Returns `NULL` if the list is empty.                               |
-| **C++ Equivalent**   | Similar a iterar até o final de uma lista encadeada em C++.                                       |
+| **Equivalent**       | Similar a iterar até o final de uma lista encadeada em C++.                                       |
 
 #### **Usage Example:**
 
@@ -423,7 +423,7 @@ Takes as a parameter an element and frees the memory of the element's content us
 | **Parameters**       | `lst`: The element to free.                                                                      |
 |                      | `del`: A function used to free the content of the element.                                        |
 | **Return value**     | None.                                                                                            |
-| **C++ Equivalent**   | Similar a remover e liberar um nó em uma lista encadeada em C++.                                  |
+| **Equivalent**       | Similar a remover e liberar um nó em uma lista encadeada em C++.                                  |
 
 #### **Usage Example:**
 
@@ -450,7 +450,7 @@ Deletes and frees the memory of all the elements in the list starting from `lst`
 | **Parameters**       | `lst`: The address of a pointer to the first element of the list.                                |
 |                      | `del`: A function used to free the content of each element.                                      |
 | **Return value**     | None.                                                                                            |
-| **C++ Equivalent**   | Similar a liberar uma lista encadeada inteira em C++.                                             |
+| **Equivalent**       | Similar a liberar uma lista encadeada inteira em C++.                                             |
 
 #### **Usage Example:**
 
@@ -477,7 +477,7 @@ Iterates through the list `lst` and applies the function `f` to the content of e
 | **Parameters**       | `lst`: The address of a pointer to the first element of the list.                                |
 |                      | `f`: The function to apply to the content of each element.                                       |
 | **Return value**     | None.                                                                                            |
-| **C++ Equivalent**   | Similar a iterar sobre uma lista encadeada e aplicar uma função em C++.                           |
+| **Equivalent**       | Similar a iterar sobre uma lista encadeada e aplicar uma função em C++.                           |
 
 #### **Usage Example:**
 
@@ -505,7 +505,7 @@ Iterates through the list `lst` and applies the function `f` to the content of e
 |                      | `f`: The function to apply to the content of each element.                                       |
 |                      | `del`: A function to free the content if necessary.                                              |
 | **Return value**     | A new list resulting from the successive applications of `f`, or `NULL` if allocation fails.      |
-| **C++ Equivalent**   | Similar to transforming a linked list into a new list in C++.                                     |
+| **Equivalent**       | Similar to transforming a linked list into a new list in C++.                                     |
 
 #### **Usage Example:**
 

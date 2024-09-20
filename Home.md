@@ -39,5 +39,5 @@ Welcome to the **Libft** documentation! This project is part of the 42 curriculu
 
 <p align="center">
 <a href="#documentation"> Top ⬆️ </a>• 
-<a href="https://github.com/pin3dev/42_Libft/wiki/Additional">Next ➡️</a>
+<a href="https://github.com/pin3dev/42_Libft/wiki/Libc">Next ➡️</a>
 </p>

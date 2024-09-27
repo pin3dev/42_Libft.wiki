@@ -1,5 +1,4 @@
 - [[Home]]
-   - inc
    - src
      - [[Libc]]
         - [[Strings|Libc#strings]]
@@ -9,3 +8,4 @@
         - [[Strings|Additional#strings]]
         - [[Utils|Additional#utils]]
         - [[Lists|Additional#lists]]
+   - inc

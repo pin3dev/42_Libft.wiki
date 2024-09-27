@@ -2,6 +2,26 @@
 
 This project is part of the 42 curriculum and serves as the foundation for understanding fundamental C programming concepts. Libft provides a custom implementation of essential standard library functions, including string manipulation, memory management, and linked list operations. Each function has been crafted to mirror or extend the capabilities of `libc` functions, with some additional utilities to enhance functionality. Explore the documentation to learn how each function works and how to integrate them into your projects.
 
+## Directory Tree 
+
+<pre>
+/printf
+│
+├── /inc
+│   └── libft.h
+│
+├── /src
+│   ├── libft.c
+│   ├── ft_strlen.c
+│   ...
+│
+└── Makefile
+</pre>
+
+
+> `/inc`: This directory contains the project header file.  
+> `/src`: This directory contains the project's source code files.  
+
 ## Logical Groups
 
 | **Function**                                                                                              | **Libc** | **Additional** | **String** | **Memory** | **Utils** | **List** |
